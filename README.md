@@ -18,5 +18,5 @@ export order (0-4 as listed) and are defined in `AIMLProject/cells.yaml` and `tr
 
 ## Known caveats
 - Overlapping tiles contain some cells twice and clip others at the edge, so per-tile validation counts exceed the number of real cells. Report cross-validated scores and, for final numbers, evaluate on full images with merged tile predictions.
-- Only 15 labeled frames; class balance differs a lot between frames. Expect noisy metrics.
+- Only 36 labeled frames; class balance differs a lot between frames. Expect noisy metrics.
 - Label Studio tasks should use date-prefixed filenames. Plain `tNNNxy1c1.png` names collide across days.
