@@ -4,6 +4,14 @@ Detects 5 cell states in bright-field images: Adhered Multiplets, Adhered Single
 Suspended Multiplets, Suspended Singlets. Class ids follow Label Studio's `classes.txt`
 export order (0-4 as listed) and are defined in `AIMLProject/cells.yaml` and `train.py`.
 
+## Sample Run
+- Clone Repository: `git clone https://github.com/jisaacson7/CHBE4803_Microscopy_Cell_Classification.git`
+- Create Conda Environment with configuration file: `conda env create -n CellAd -f environment.yml`
+- Activate Conda environment: `conda activate CellAd`
+- Pull all Image Datasets with GitHub LFS: `git lfs install; git lfs pull`
+- Run tiling across sample image: `python preprocessing/tile.py sample_image/ tiles_sample/`
+- Run YOLO model on tile directory with YOLO CLI: `yolo predict model='best_weight/best.pt' source="tiles_sample"`
+
 ## Data layout (`AIMLProject/dataset/`)
 - `images/{train,val}` + `labels/{train,val}`: full 2000x1494 frames and YOLO labels
 - `images/{train,val}_split` + `labels/..._split`: 640x640 tiles (20% overlap) used for training
