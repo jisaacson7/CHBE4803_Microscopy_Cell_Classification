@@ -13,3 +13,7 @@ AIMLProject/dataset/images/train_split_640/
 AIMLProject/dataset/images/val_split_640/
 AIMLProject/dataset/labels/train_split_640/
 AIMLProject/dataset/labels/val_split_640/
+*.tif
+*.tiff
+AIMLProject/sample_image/
+AIMLProject/tiles/
